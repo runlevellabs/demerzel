@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/brand/demerzel-lockup-dark.svg">
+  <img src="docs/brand/demerzel-lockup-light.svg" alt="Demerzel" height="56">
+</picture>
+
 # Demerzel
 
 ![Demerzel: a geometric archive with cyan and gold linework.](docs/assets/readme-header.png)
